@@ -15,10 +15,11 @@
 `sudo mount -t  iso9660 -o loop texlive*.iso /mnt/`
 
 开始安装：
+`cd /mnt`
 
 `sudo ./install-tl --gui=perltk`
 
-将create symlinks in system directories可后面的选项设置为Yes，开始安装。
+将create symlinks in system directories后面的选项设置为Yes，开始安装。
 
 ## XeCJK字体
 
