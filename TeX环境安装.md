@@ -1,5 +1,42 @@
 # Windows平台
-![测试图片](https://github.com/shifujun/UESTCthesis/wiki/images/图片1.png)
+Windows平台上一般使用MiKTeX套装，它集成了TeX的各种编译器、辅助工具还能管理LaTeX宏包，并在缺失宏包时自动联网下载、安装。同时它还自带了名为TexWorks的TeX编辑器。
+
+MiKTeX具有32位和64位两种安装包。据经验其32位版本在64位的Windows上编译速度明显变慢。因而安装前确认Windows是32位还是64位的版本十分重要。  
+确认方法：  
+打开**控制面板\系统和安全\系统**，其中应有**系统类型**写明是32位操作系统还是64位操作系统。
+
+MiKTeX的官方网站是：[http://miktex.org/](http://miktex.org/)，但是其将安装包托管在CTAN镜像服务器中。因此我们可以直接从我校的镜像服务器下载安装包：  
+[http://mirrors.stuhome.net/CTAN/systems/win32/miktex/setup/basic-miktex.exe](http://mirrors.stuhome.net/CTAN/systems/win32/miktex/setup/basic-miktex.exe "32位安装包")（32位安装包）  
+[http://mirrors.stuhome.net/CTAN/systems/win32/miktex/setup/basic-miktex-x64.exe](http://mirrors.stuhome.net/CTAN/systems/win32/miktex/setup/basic-miktex-x64.exe "64位安装包")（64位安装包）
+
+下载后运行安装程序，步骤截图如下：  
+![安装MiKTeX步骤截图1](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX01.jpg)  
+![安装MiKTeX步骤截图2](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX02.jpg)  
+![安装MiKTeX步骤截图3](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX03.jpg)  
+![安装MiKTeX步骤截图4](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX04.jpg)  
+![安装MiKTeX步骤截图5](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX05.jpg)  
+![安装MiKTeX步骤截图6](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX06.jpg)  
+![安装MiKTeX步骤截图7](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX07.jpg)  
+![安装MiKTeX步骤截图8](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX08.jpg)  
+
+前面安装的MiKTeX是Basic版的，其包含的宏包较为基础，缺少部分UESTCthesis模板所需的宏包。缺少的宏包在第一次编译模板时会自动联网下载安装。
+
+编译前，我们首先设置一下MiKTeX的镜像源，以便加快下载宏包的速度。  
+打开**开始菜单\MiKTeX 2.9\Maintenance (Admin)\Package Manager (Admin)**，选择菜单栏上的Repository->Change Package Repository..  
+![更改默认源步骤1](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX09.jpg)  
+![更改默认源步骤2](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX10.jpg)  
+![更改默认源步骤3](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX11.jpg)  
+![更改默认源步骤4](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX12.jpg)  
+等待最后这个Synchronize对话框自动关闭后关闭Package Manager (Admin)即可。
+
+将模板下载到本地后，先解压，然后进入example*工作目录*。再从**windows下编译脚本.zip**中解压出两个bat文件放在工作目录中。如下图：  
+![解压编译脚本](https://github.com/shifujun/UESTCthesis/wiki/images/Compile01.jpg)
+然后双击compile.bat即开始编译，如下图：  
+![开始编译](https://github.com/shifujun/UESTCthesis/wiki/images/Compile02.jpg)  
+第一次编译会自动下载缺失的宏包，所以会比较慢。以后再次编译时就不会这样了。
+编译完成后检查*工作目录*中新生成的thesis.pdf文件。
+
+至此，你的MiKTeX已经可以离线正常编译UESTCthesis模板了。
 # Linux平台
 ## 下载镜像
 推荐中科大镜像站：[下载镜像](http://mirrors.ustc.edu.cn/CTAN/systems/texlive/Images/)。
