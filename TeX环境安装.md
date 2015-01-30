@@ -3,6 +3,7 @@
 - [Windows平台](https://github.com/shifujun/UESTCthesis/wiki/TeX环境安装#windows平台)
 - [Linux平台](https://github.com/shifujun/UESTCthesis/wiki/TeX环境安装#linux平台)
 - [Mac平台](https://github.com/shifujun/UESTCthesis/wiki/TeX环境安装#mac平台)
+
 # Windows平台
 Windows平台上一般使用MiKTeX套装，它集成了TeX的各种编译器、辅助工具还能管理LaTeX宏包，并在缺失宏包时自动联网下载、安装。同时它还自带了名为TexWorks的TeX编辑器。
 
