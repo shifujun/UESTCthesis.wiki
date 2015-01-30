@@ -1,3 +1,8 @@
+目前使用TeX编写文档需要用到大量程序和配套的配置文件，因此目前TeX环境都是由TeX的集成发行版提供的。Windows平台上比较流行的是MiKTeX，Linux平台上比较流行的是TeXLive，Mac平台上比较流行的是MacTeX。这些发行版会管理TeX的程序和LaTeX宏包，并能配置好运行环境。此Wiki面向TeX的完全新手，一步一步地指导大家如何安装这些套装并编译UESTCthesis模板。  
+#目录：
+- [Windows平台](https://github.com/shifujun/UESTCthesis/wiki/TeX环境安装#windows平台)
+- [Linux平台](https://github.com/shifujun/UESTCthesis/wiki/TeX环境安装#linux平台)
+- [Mac平台](https://github.com/shifujun/UESTCthesis/wiki/TeX环境安装#mac平台)
 # Windows平台
 Windows平台上一般使用MiKTeX套装，它集成了TeX的各种编译器、辅助工具还能管理LaTeX宏包，并在缺失宏包时自动联网下载、安装。同时它还自带了名为TexWorks的TeX编辑器。
 
