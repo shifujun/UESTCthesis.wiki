@@ -87,3 +87,29 @@ MiKTeX的官方网站是：[http://miktex.org/](http://miktex.org/)，但是其�
 `fc-cache -vf`
 
 # Mac平台
+## 下载并安装MacTeX
+在Mac上一般安装MacTeX套装。其官方主页是[http://tug.org/mactex/](http://tug.org/mactex/)，下载MacTeX.pkg。
+该安装包也在CTAN镜像中存在，可以在我校镜像服务器中下载：  
+[http://mirrors.stuhome.net/CTAN/systems/mac/mactex/MacTeX.pkg](http://mirrors.stuhome.net/CTAN/systems/mac/mactex/MacTeX.pkg)
+
+下载后安装即可。大约需要4.2GB。需要提醒的是，MacTeX没有一个友好的卸载程序。
+
+目前根据其主页上的信息[http://tug.org/mactex/yosemite.html](http://tug.org/mactex/yosemite.html)。MacTeX在Yosemite上有些许bug，但不严重。
+
+## 第一次编译
+
+下载UESTCthesis模板后解压，进入其中一个*工作目录*example。从**linux,mac下编译脚本.zip**中解压出两个sh文件。  
+![解压编译脚本](https://github.com/shifujun/UESTCthesis/wiki/images/MacTeX01.jpg)  
+
+
+UESTCthesis模板目前没有支持开源字体，而是使用了Windows自带的宋体和黑体。这两种字体在Linux和Mac OS中都是没有的。从Windows系统的C:\Windows\Fonts中复制simsun.ttc（宋体 常规）和simhei.ttf（黑体 常规）到模板的工作目录中（例如\UESTCthesis_v1.0.1\example中）。
+
+然后打开终端程序。  
+![第一次编译](https://github.com/shifujun/UESTCthesis/wiki/images/MacTeX02.jpg)  
+首先用cd命令切换到模板的工作目录，如图中第2行所示。  
+第3、4行的chmod命令是给两个脚本加上运行权限，**这两步只需要做这一次**。  
+然后运行compile.sh  
+
+编译后检查生成的thesis.pdf文件即可。
+
+注：经测试MacTeX-2014版安装后已无需任何更新即可编译UESTCthesis_v1.0.1。如用旧版本的MacTeX不能正常编译，请尝试用TeX Live Utility程序更新宏包。
