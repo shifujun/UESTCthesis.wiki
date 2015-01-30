@@ -44,8 +44,13 @@ MiKTeX的官方网站是：[http://miktex.org/](http://miktex.org/)，但是其�
 
 至此，你的MiKTeX已经可以离线正常编译UESTCthesis模板了。
 # Linux平台
+Linux的许多发行版如Ubuntu、ArchLinux等具有自己的软件管理器，一般都会将TeXLive管理在内。可直接用管理器安装TeXLive2014版。
+
+安装后的操作和Mac平台完全一致。即从Windows复制两字体，解压编译脚本，运行。详见Mac安装部分。作者近日没时间安装Linux进行截图，但可以保证之前确实在Linux上测试过，UESTCthesis可在Linux中使用。
+
+如果你的发行版中没有TeXLive，则需要下载TeXLive的ISO安装镜像进行安装。
 ## 下载镜像
-推荐中科大镜像站：[下载镜像](http://mirrors.ustc.edu.cn/CTAN/systems/texlive/Images/)。
+推荐中科大镜像站：[下载镜像](http://mirrors.stuhome.net/CTAN/systems/texlive/Images/texlive2014.iso)。
 
 ## 安装
 
