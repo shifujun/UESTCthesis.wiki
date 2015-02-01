@@ -67,7 +67,8 @@ Linux的许多发行版如Ubuntu、ArchLinux等具有自己的软件管理器，
 
 `sudo ./install-tl --gui=perltk`
 
-将create symlinks in system directories后面的选项设置为Yes，开始安装。
+将create symlinks in system directories后面的选项设置为Yes，如下图所示，点击顺序：青－》红－》蓝－》黄。等待安装结束即可。
+![安装示意](https://raw.githubusercontent.com/OnceMore2020/OnceLinux/master/TEXLIVE/texlive-install.png)
 
 ## XeCJK字体
 
