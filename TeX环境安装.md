@@ -16,29 +16,29 @@ MiKTeX的官方网站是：[http://miktex.org/](http://miktex.org/)，但是其�
 [http://mirrors.stuhome.net/CTAN/systems/win32/miktex/setup/basic-miktex-x64.exe](http://mirrors.stuhome.net/CTAN/systems/win32/miktex/setup/basic-miktex-x64.exe "64位安装包")（64位安装包）
 
 下载后运行安装程序，步骤截图如下：  
-![安装MiKTeX步骤截图1](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX01.jpg)  
-![安装MiKTeX步骤截图2](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX02.jpg)  
-![安装MiKTeX步骤截图3](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX03.jpg)  
-![安装MiKTeX步骤截图4](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX04.jpg)  
-![安装MiKTeX步骤截图5](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX05.jpg)  
-![安装MiKTeX步骤截图6](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX06.jpg)  
-![安装MiKTeX步骤截图7](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX07.jpg)  
-![安装MiKTeX步骤截图8](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX08.jpg)  
+![安装MiKTeX步骤截图1](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX01.jpg)  
+![安装MiKTeX步骤截图2](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX02.jpg)  
+![安装MiKTeX步骤截图3](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX03.jpg)  
+![安装MiKTeX步骤截图4](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX04.jpg)  
+![安装MiKTeX步骤截图5](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX05.jpg)  
+![安装MiKTeX步骤截图6](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX06.jpg)  
+![安装MiKTeX步骤截图7](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX07.jpg)  
+![安装MiKTeX步骤截图8](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX08.jpg)  
 
 前面安装的MiKTeX是Basic版的，其包含的宏包较为基础，缺少部分UESTCthesis模板所需的宏包。缺少的宏包在第一次编译模板时会自动联网下载安装。
 
 编译前，我们首先设置一下MiKTeX的镜像源，以便加快下载宏包的速度。  
 打开**开始菜单\MiKTeX 2.9\Maintenance (Admin)\Package Manager (Admin)**，选择菜单栏上的Repository->Change Package Repository..  
-![更改默认源步骤1](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX09.jpg)  
-![更改默认源步骤2](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX10.jpg)  
-![更改默认源步骤3](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX11.jpg)  
-![更改默认源步骤4](https://github.com/shifujun/UESTCthesis/wiki/images/InstallMiKTeX12.jpg)  
+![更改默认源步骤1](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX09.jpg)  
+![更改默认源步骤2](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX10.jpg)  
+![更改默认源步骤3](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX11.jpg)  
+![更改默认源步骤4](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX12.jpg)  
 等待最后这个Synchronize对话框自动关闭后关闭Package Manager (Admin)即可。
 
 将模板下载到本地后，先解压，然后进入example*工作目录*。再从**windows下编译脚本.zip**中解压出两个bat文件放在工作目录中。如下图：  
-![解压编译脚本](https://github.com/shifujun/UESTCthesis/wiki/images/Compile01.jpg)
+![解压编译脚本](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/Compile01.jpg)
 然后双击compile.bat即开始编译，如下图：  
-![开始编译](https://github.com/shifujun/UESTCthesis/wiki/images/Compile02.jpg)  
+![开始编译](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/Compile02.jpg)  
 第一次编译会自动下载缺失的宏包，所以会比较慢。以后再次编译时就不会这样了。
 编译完成后检查*工作目录*中新生成的thesis.pdf文件。
 
@@ -50,7 +50,7 @@ Linux的许多发行版如Ubuntu、ArchLinux等具有自己的软件管理器，
 
 如果你的发行版中没有TeXLive，则需要下载TeXLive的ISO安装镜像进行安装。
 ## 下载镜像
-推荐我校镜像站：[下载镜像](http://mirrors.stuhome.net/CTAN/systems/texlive/Images/texlive2014.iso)。
+推荐我校镜像站：[下载镜像](http://mirrors.stuhome.net/CTAN/systems/texlive/images/TeX环境安装/texlive2014.iso)。
 
 ## 安装
 
@@ -111,13 +111,13 @@ Linux的许多发行版如Ubuntu、ArchLinux等具有自己的软件管理器，
 ## 第一次编译
 
 下载UESTCthesis模板后解压，进入其中一个*工作目录*example。从**linux,mac下编译脚本.zip**中解压出两个sh文件。  
-![解压编译脚本](https://github.com/shifujun/UESTCthesis/wiki/images/MacTeX01.jpg)  
+![解压编译脚本](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/MacTeX01.jpg)  
 
 
 UESTCthesis模板目前没有支持开源字体，而是使用了Windows自带的宋体和黑体。这两种字体在Linux和Mac OS中都是没有的。从Windows系统的C:\Windows\Fonts中复制simsun.ttc（宋体 常规）和simhei.ttf（黑体 常规）到模板的工作目录中（例如\UESTCthesis_v1.0.1\example中）。
 
 然后打开终端程序。  
-![第一次编译](https://github.com/shifujun/UESTCthesis/wiki/images/MacTeX02.jpg)  
+![第一次编译](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/MacTeX02.jpg)  
 首先用cd命令切换到模板的工作目录，如图中第2行所示。  
 第3、4行的chmod命令是给两个脚本加上运行权限，**这两步只需要做这一次**。  
 然后运行compile.sh  
