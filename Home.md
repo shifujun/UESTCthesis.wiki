@@ -10,7 +10,8 @@ Wiki的编辑权限已开放。我非常欢迎大家帮我编辑Wiki，包括改
 5. [插入数学式](https://github.com/shifujun/UESTCthesis/wiki/%E6%8F%92%E5%85%A5%E6%95%B0%E5%AD%A6%E5%BC%8F)
 6. [插入符号](https://github.com/shifujun/UESTCthesis/wiki/%E6%8F%92%E5%85%A5%E7%AC%A6%E5%8F%B7)
 7. [插入脚注](https://github.com/shifujun/UESTCthesis/wiki/%E6%8F%92%E5%85%A5%E8%84%9A%E6%B3%A8)
-8. [添加封面并准备提交电子档](https://github.com/shifujun/UESTCthesis/wiki/%E6%B7%BB%E5%8A%A0%E5%B0%81%E9%9D%A2%E5%B9%B6%E5%87%86%E5%A4%87%E6%8F%90%E4%BA%A4%E7%94%B5%E5%AD%90%E6%A1%A3)
+8. [排版源代码](https://github.com/shifujun/UESTCthesis/wiki/%E6%8E%92%E7%89%88%E6%BA%90%E4%BB%A3%E7%A0%81)
+9. [添加封面并准备提交电子档](https://github.com/shifujun/UESTCthesis/wiki/%E6%B7%BB%E5%8A%A0%E5%B0%81%E9%9D%A2%E5%B9%B6%E5%87%86%E5%A4%87%E6%8F%90%E4%BA%A4%E7%94%B5%E5%AD%90%E6%A1%A3)
 
 # 可选功能
 1. [图表目录](https://github.com/shifujun/UESTCthesis/wiki/%E5%9B%BE%E8%A1%A8%E7%9B%AE%E5%BD%95)
