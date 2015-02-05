@@ -11,8 +11,10 @@ Wiki的编辑权限已开放。我非常欢迎大家帮我编辑Wiki，包括改
 6. [插入符号](https://github.com/shifujun/UESTCthesis/wiki/%E6%8F%92%E5%85%A5%E7%AC%A6%E5%8F%B7)
 7. [插入脚注](https://github.com/shifujun/UESTCthesis/wiki/%E6%8F%92%E5%85%A5%E8%84%9A%E6%B3%A8)
 8. [添加封面并准备提交电子档](https://github.com/shifujun/UESTCthesis/wiki/%E6%B7%BB%E5%8A%A0%E5%B0%81%E9%9D%A2%E5%B9%B6%E5%87%86%E5%A4%87%E6%8F%90%E4%BA%A4%E7%94%B5%E5%AD%90%E6%A1%A3)
+
 # 可选功能
 1. [图表目录](https://github.com/shifujun/UESTCthesis/wiki/%E5%9B%BE%E8%A1%A8%E7%9B%AE%E5%BD%95)
 2. [加入个人简历](https://github.com/shifujun/UESTCthesis/wiki/%E5%8A%A0%E5%85%A5%E4%B8%AA%E4%BA%BA%E7%AE%80%E5%8E%86)
+
 # 常见问题
 * [为什么有些章最后多出一个空白页？](https://github.com/shifujun/UESTCthesis/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E4%BA%9B%E7%AB%A0%E6%9C%80%E5%90%8E%E5%A4%9A%E5%87%BA%E4%B8%80%E4%B8%AA%E7%A9%BA%E7%99%BD%E9%A1%B5%EF%BC%9F)
