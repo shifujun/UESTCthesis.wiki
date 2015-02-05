@@ -11,7 +11,9 @@ Wiki的编辑权限已开放。我非常欢迎大家帮我编辑Wiki，包括改
 6. [插入符号](https://github.com/shifujun/UESTCthesis/wiki/%E6%8F%92%E5%85%A5%E7%AC%A6%E5%8F%B7)
 7. [插入脚注](https://github.com/shifujun/UESTCthesis/wiki/%E6%8F%92%E5%85%A5%E8%84%9A%E6%B3%A8)
 8. [排版源代码](https://github.com/shifujun/UESTCthesis/wiki/%E6%8E%92%E7%89%88%E6%BA%90%E4%BB%A3%E7%A0%81)
-9. [添加封面并准备提交电子档](https://github.com/shifujun/UESTCthesis/wiki/%E6%B7%BB%E5%8A%A0%E5%B0%81%E9%9D%A2%E5%B9%B6%E5%87%86%E5%A4%87%E6%8F%90%E4%BA%A4%E7%94%B5%E5%AD%90%E6%A1%A3)
+9. [录入参考文献和研究成果](https://github.com/shifujun/UESTCthesis/wiki/%E5%BD%95%E5%85%A5%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE%E5%92%8C%E7%A0%94%E7%A9%B6%E6%88%90%E6%9E%9C)
+10. [编辑摘要、致谢、附录和外文资料](https://github.com/shifujun/UESTCthesis/wiki/%E7%BC%96%E8%BE%91%E6%91%98%E8%A6%81%E3%80%81%E8%87%B4%E8%B0%A2%E3%80%81%E9%99%84%E5%BD%95%E5%92%8C%E5%A4%96%E6%96%87%E8%B5%84%E6%96%99)
+11. [添加封面并准备提交电子档](https://github.com/shifujun/UESTCthesis/wiki/%E6%B7%BB%E5%8A%A0%E5%B0%81%E9%9D%A2%E5%B9%B6%E5%87%86%E5%A4%87%E6%8F%90%E4%BA%A4%E7%94%B5%E5%AD%90%E6%A1%A3)
 
 # 可选功能
 1. [图表目录](https://github.com/shifujun/UESTCthesis/wiki/%E5%9B%BE%E8%A1%A8%E7%9B%AE%E5%BD%95)
