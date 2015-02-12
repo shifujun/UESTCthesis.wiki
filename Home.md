@@ -9,17 +9,17 @@ Wiki的编辑权限已开放。我非常欢迎大家帮我编辑Wiki，包括改
 4. [插入表格](https://github.com/shifujun/UESTCthesis/wiki/%E6%8F%92%E5%85%A5%E8%A1%A8%E6%A0%BC)
 5. [插入数学式](https://github.com/shifujun/UESTCthesis/wiki/%E6%8F%92%E5%85%A5%E6%95%B0%E5%AD%A6%E5%BC%8F)
 6. [插入符号](https://github.com/shifujun/UESTCthesis/wiki/%E6%8F%92%E5%85%A5%E7%AC%A6%E5%8F%B7)
-7. [插入脚注](https://github.com/shifujun/UESTCthesis/wiki/%E6%8F%92%E5%85%A5%E8%84%9A%E6%B3%A8)
-8. [排版源代码](https://github.com/shifujun/UESTCthesis/wiki/%E6%8E%92%E7%89%88%E6%BA%90%E4%BB%A3%E7%A0%81)
-9. [录入参考文献和研究成果](https://github.com/shifujun/UESTCthesis/wiki/%E5%BD%95%E5%85%A5%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE%E5%92%8C%E7%A0%94%E7%A9%B6%E6%88%90%E6%9E%9C)
-10. [编辑摘要、致谢、附录和外文资料](https://github.com/shifujun/UESTCthesis/wiki/%E7%BC%96%E8%BE%91%E6%91%98%E8%A6%81%E3%80%81%E8%87%B4%E8%B0%A2%E3%80%81%E9%99%84%E5%BD%95%E5%92%8C%E5%A4%96%E6%96%87%E8%B5%84%E6%96%99)
-11. [添加封面并准备提交电子档](https://github.com/shifujun/UESTCthesis/wiki/%E6%B7%BB%E5%8A%A0%E5%B0%81%E9%9D%A2%E5%B9%B6%E5%87%86%E5%A4%87%E6%8F%90%E4%BA%A4%E7%94%B5%E5%AD%90%E6%A1%A3)
+7.  [使用枚举环境](https://github.com/shifujun/UESTCthesis/wiki/%E4%BD%BF%E7%94%A8%E6%9E%9A%E4%B8%BE%E7%8E%AF%E5%A2%83)
+8. [插入脚注](https://github.com/shifujun/UESTCthesis/wiki/%E6%8F%92%E5%85%A5%E8%84%9A%E6%B3%A8)
+9. [排版源代码](https://github.com/shifujun/UESTCthesis/wiki/%E6%8E%92%E7%89%88%E6%BA%90%E4%BB%A3%E7%A0%81)
+10. [录入参考文献和研究成果](https://github.com/shifujun/UESTCthesis/wiki/%E5%BD%95%E5%85%A5%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE%E5%92%8C%E7%A0%94%E7%A9%B6%E6%88%90%E6%9E%9C)
+11. [编辑摘要、致谢、附录和外文资料](https://github.com/shifujun/UESTCthesis/wiki/%E7%BC%96%E8%BE%91%E6%91%98%E8%A6%81%E3%80%81%E8%87%B4%E8%B0%A2%E3%80%81%E9%99%84%E5%BD%95%E5%92%8C%E5%A4%96%E6%96%87%E8%B5%84%E6%96%99)
+12. [添加封面并准备提交电子档](https://github.com/shifujun/UESTCthesis/wiki/%E6%B7%BB%E5%8A%A0%E5%B0%81%E9%9D%A2%E5%B9%B6%E5%87%86%E5%A4%87%E6%8F%90%E4%BA%A4%E7%94%B5%E5%AD%90%E6%A1%A3)
 
 # 可选功能
 1. [图表目录](https://github.com/shifujun/UESTCthesis/wiki/%E5%9B%BE%E8%A1%A8%E7%9B%AE%E5%BD%95)
 2. [加入个人简历](https://github.com/shifujun/UESTCthesis/wiki/%E5%8A%A0%E5%85%A5%E4%B8%AA%E4%BA%BA%E7%AE%80%E5%8E%86)
 3. [使用主要符号表和缩略词表](https://github.com/shifujun/UESTCthesis/wiki/%E4%BD%BF%E7%94%A8%E4%B8%BB%E8%A6%81%E7%AC%A6%E5%8F%B7%E8%A1%A8%E5%92%8C%E7%BC%A9%E7%95%A5%E8%AF%8D%E8%A1%A8)
-4. [使用枚举环境](https://github.com/shifujun/UESTCthesis/wiki/%E4%BD%BF%E7%94%A8%E6%9E%9A%E4%B8%BE%E7%8E%AF%E5%A2%83)
 
 # 常见问题
 * [为什么有些章最后多出一个空白页？](https://github.com/shifujun/UESTCthesis/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E4%BA%9B%E7%AB%A0%E6%9C%80%E5%90%8E%E5%A4%9A%E5%87%BA%E4%B8%80%E4%B8%AA%E7%A9%BA%E7%99%BD%E9%A1%B5%EF%BC%9F)
