@@ -2,7 +2,7 @@
 
 Wiki的编辑权限已开放。我非常欢迎大家帮我编辑Wiki，包括改动我写的Wiki，帮我修改一些描述不清或者啰嗦的地方。如果我将您的编辑改动回来了，也希望您能谅解，我一定是想强调什么内容才会这样做的。
 
-# 模板使用说明目录
+# 必读内容
 1. [TeX环境安装](https://github.com/shifujun/UESTCthesis/wiki/TeX%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
 2. [模板使用入门](https://github.com/shifujun/UESTCthesis/wiki/%E6%A8%A1%E6%9D%BF%E4%BD%BF%E7%94%A8%E5%85%A5%E9%97%A8)
 3. [插入图片](https://github.com/shifujun/UESTCthesis/wiki/%E6%8F%92%E5%85%A5%E5%9B%BE%E7%89%87)
