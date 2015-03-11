@@ -35,7 +35,7 @@ MiKTeX的官方网站是：[http://miktex.org/](http://miktex.org/)，但是其�
 ![更改默认源步骤4](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX12.jpg)  
 等待最后这个Synchronize对话框自动关闭后关闭Package Manager (Admin)即可。
 
-将模板下载到本地后，先解压，然后进入example*工作目录*。再从**windows下编译脚本.zip**中解压出两个bat文件放在工作目录中。如下图：  
+将模板下载到本地后（下载地址：[https://github.com/shifujun/UESTCthesis/archive/master.zip](https://github.com/shifujun/UESTCthesis/archive/master.zip "https://github.com/shifujun/UESTCthesis/archive/master.zip")），先解压，然后进入example*工作目录*。再从**windows下编译脚本.zip**中解压出两个bat文件放在工作目录中。如下图：  
 ![解压编译脚本](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/Compile01.jpg)
 然后双击compile.bat即开始编译，如下图：  
 ![开始编译](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/Compile02.jpg)  
@@ -110,7 +110,7 @@ Linux的许多发行版如Ubuntu、ArchLinux等具有自己的软件管理器，
 
 ## 第一次编译
 
-下载UESTCthesis模板后解压，进入其中一个*工作目录*example。从**linux,mac下编译脚本.zip**中解压出两个sh文件。  
+下载UESTCthesis模板后（（下载地址：[https://github.com/shifujun/UESTCthesis/archive/master.zip](https://github.com/shifujun/UESTCthesis/archive/master.zip "https://github.com/shifujun/UESTCthesis/archive/master.zip")）），解压，进入其中一个*工作目录*example。从**linux,mac下编译脚本.zip**中解压出两个sh文件。  
 ![解压编译脚本](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/MacTeX01.jpg)  
 
 
