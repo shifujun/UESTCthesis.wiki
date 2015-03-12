@@ -25,3 +25,4 @@ Wiki的编辑权限已开放。我非常欢迎大家帮我编辑Wiki，包括改
 
 # 常见问题
 * [为什么有些章最后多出一个空白页？](https://github.com/shifujun/UESTCthesis/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E4%BA%9B%E7%AB%A0%E6%9C%80%E5%90%8E%E5%A4%9A%E5%87%BA%E4%B8%80%E4%B8%AA%E7%A9%BA%E7%99%BD%E9%A1%B5%EF%BC%9F)
+* [为什么正文之前存在空白页，页码不连续？](https://github.com/shifujun/UESTCthesis/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E6%AD%A3%E6%96%87%E4%B9%8B%E5%89%8D%E5%AD%98%E5%9C%A8%E7%A9%BA%E7%99%BD%E9%A1%B5%EF%BC%8C%E9%A1%B5%E7%A0%81%E4%B8%8D%E8%BF%9E%E7%BB%AD%EF%BC%9F)
