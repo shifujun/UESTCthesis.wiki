@@ -24,6 +24,7 @@ Wiki的编辑权限已开放。我非常欢迎大家帮我编辑Wiki，包括改
 6. [english option for international students](https://github.com/shifujun/UESTCthesis/wiki/english-option-for-international-students)
 
 # 常见问题
+* [为什么用记事本编辑cls文件后无法编译？](https://github.com/shifujun/UESTCthesis/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E7%94%A8%E8%AE%B0%E4%BA%8B%E6%9C%AC%E7%BC%96%E8%BE%91cls%E6%96%87%E4%BB%B6%E5%90%8E%E6%97%A0%E6%B3%95%E7%BC%96%E8%AF%91%EF%BC%9F)
 * [为什么有些章最后多出一个空白页？](https://github.com/shifujun/UESTCthesis/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E4%BA%9B%E7%AB%A0%E6%9C%80%E5%90%8E%E5%A4%9A%E5%87%BA%E4%B8%80%E4%B8%AA%E7%A9%BA%E7%99%BD%E9%A1%B5%EF%BC%9F)
 * [为什么正文之前存在空白页，页码不连续？](https://github.com/shifujun/UESTCthesis/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E6%AD%A3%E6%96%87%E4%B9%8B%E5%89%8D%E5%AD%98%E5%9C%A8%E7%A9%BA%E7%99%BD%E9%A1%B5%EF%BC%8C%E9%A1%B5%E7%A0%81%E4%B8%8D%E8%BF%9E%E7%BB%AD%EF%BC%9F)
 * [为什么有些行超出其他行右边很多才换行？](https://github.com/shifujun/UESTCthesis/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E4%BA%9B%E8%A1%8C%E8%B6%85%E5%87%BA%E5%85%B6%E4%BB%96%E8%A1%8C%E5%8F%B3%E8%BE%B9%E5%BE%88%E5%A4%9A%E6%89%8D%E6%8D%A2%E8%A1%8C%EF%BC%9F)
