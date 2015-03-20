@@ -106,7 +106,7 @@ Linux的许多发行版如Ubuntu、ArchLinux等具有自己的软件管理器，
 
 下载后安装即可。大约需要4.2GB。需要提醒的是，MacTeX没有一个友好的卸载程序。
 
-目前根据其主页上的信息[http://tug.org/mactex/yosemite.html](http://tug.org/mactex/yosemite.html)。MacTeX在Yosemite上有些许bug，但不严重。
+目前根据其主页上的信息[http://tug.org/mactex/yosemite.html](http://tug.org/mactex/yosemite.html)，MacTeX在Yosemite上有些许bug，但不严重。
 
 ## 第一次编译
 
