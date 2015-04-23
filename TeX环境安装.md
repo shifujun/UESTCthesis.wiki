@@ -38,7 +38,7 @@ MiKTeX的官方网站是：[http://miktex.org/](http://miktex.org/)，但是其�
 等待最后这个Synchronize对话框自动关闭后关闭Package Manager (Admin)即可。
 
 将模板下载到本地后（下载地址：[https://github.com/shifujun/UESTCthesis/archive/master.zip](https://github.com/shifujun/UESTCthesis/archive/master.zip "https://github.com/shifujun/UESTCthesis/archive/master.zip")），先解压，然后进入example*工作目录*。再从**windows下编译脚本.zip**中解压出两个bat文件放在工作目录中。如下图：  
-![解压编译脚本](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/Compile01.jpg)
+![解压编译脚本](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/Compile01.jpg)  
 然后双击compile.bat即开始编译，如下图：  
 ![开始编译](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/Compile02.jpg)  
 第一次编译会自动下载缺失的宏包，所以会比较慢。以后再次编译时就不会这样了。
@@ -70,7 +70,7 @@ Linux的许多发行版如Ubuntu、ArchLinux等具有自己的软件管理器，
 `sudo ./install-tl --gui=perltk`
 
 将create symlinks in system directories后面的选项设置为Yes，如下图所示，点击顺序：青－》红－》蓝－》黄。等待安装结束即可。
-![安装示意](https://raw.githubusercontent.com/OnceMore2020/OnceLinux/master/TEXLIVE/texlive-install.png)
+![安装示意](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/texlive-install.png)
 
 ## XeCJK字体
 
