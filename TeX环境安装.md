@@ -5,6 +5,8 @@
 - [Mac平台](https://github.com/shifujun/UESTCthesis/wiki/TeX环境安装#mac平台)
 
 # Windows平台
+如果您的电脑上装有CTeX套装，请先卸载它。因为它很久不更新了，会造成很多奇怪的问题。
+
 Windows平台上一般使用MiKTeX套装，它集成了TeX的各种编译器、辅助工具还能管理LaTeX宏包，并在缺失宏包时自动联网下载、安装。同时它还自带了名为TexWorks的TeX编辑器。
 
 MiKTeX具有32位和64位两种安装包。据经验其32位版本在64位的Windows上编译速度明显变慢。因而安装前确认Windows是32位还是64位的版本十分重要。  
