@@ -1,6 +1,12 @@
-模板的Wiki刚刚开始创建，主要工作是将原有说明文档.pdf的内容移动过来。虽说是移动，但大部分内容都会重新编辑。在去掉过时内容的同时也会尽量精简内容。和模板无关的LaTeX知识不在此介绍。Wiki关注的是在使用本模板过程中会遇到的问题。
+模板的Wiki已基本完成。通常使用LaTeX编写论文不可能拿来就立即使用。模板的Wiki内容并不是非常多，强烈建议用户至少读完全部的必读内容再使用模板。如果有哪些内容是看不懂的，可以新建issue说明。
 
 Wiki的编辑权限已开放。我非常欢迎大家帮我编辑Wiki，包括改动我写的Wiki，帮我修改一些描述不清或者啰嗦的地方。如果我将您的编辑改动回来了，也希望您能谅解，我一定是想强调什么内容才会这样做的。
+
+如果您新建了Wiki，请将其添加到下方的目录。
+
+模板还需要面向留学生同学编写英文的Wiki。如果您英语比较好，欢迎联系我。
+
+
 
 # 必读内容
 1. [TeX环境安装](https://github.com/shifujun/UESTCthesis/wiki/TeX%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
@@ -29,5 +35,4 @@ Wiki的编辑权限已开放。我非常欢迎大家帮我编辑Wiki，包括改
 * [为什么正文之前存在空白页，页码不连续？](https://github.com/shifujun/UESTCthesis/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E6%AD%A3%E6%96%87%E4%B9%8B%E5%89%8D%E5%AD%98%E5%9C%A8%E7%A9%BA%E7%99%BD%E9%A1%B5%EF%BC%8C%E9%A1%B5%E7%A0%81%E4%B8%8D%E8%BF%9E%E7%BB%AD%EF%BC%9F)
 * [为什么有些行超出其他行右边很多才换行？](https://github.com/shifujun/UESTCthesis/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E4%BA%9B%E8%A1%8C%E8%B6%85%E5%87%BA%E5%85%B6%E4%BB%96%E8%A1%8C%E5%8F%B3%E8%BE%B9%E5%BE%88%E5%A4%9A%E6%89%8D%E6%8D%A2%E8%A1%8C%EF%BC%9F)
 * [如何缩减较大的空白？](https://github.com/shifujun/UESTCthesis/wiki/%E5%A6%82%E4%BD%95%E7%BC%A9%E5%87%8F%E8%BE%83%E5%A4%A7%E7%9A%84%E7%A9%BA%E7%99%BD%EF%BC%9F)
-* [想要使用无衬线大写粗斜体怎么办？]
-(https://github.com/shifujun/UESTCthesis/wiki/%E6%83%B3%E8%A6%81%E4%BD%BF%E7%94%A8%E6%97%A0%E8%A1%AC%E7%BA%BF%E5%A4%A7%E5%86%99%E7%B2%97%E6%96%9C%E4%BD%93%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+* [想要使用无衬线大写粗斜体怎么办？](https://github.com/shifujun/UESTCthesis/wiki/%E6%83%B3%E8%A6%81%E4%BD%BF%E7%94%A8%E6%97%A0%E8%A1%AC%E7%BA%BF%E5%A4%A7%E5%86%99%E7%B2%97%E6%96%9C%E4%BD%93%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
