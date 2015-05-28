@@ -30,7 +30,7 @@ http://fs.fudan.edu.cn/mirror/CTAN/systems/texlive/Images/texlive2014.iso
 
 4、compile.bat需要修改一下，记事本打开这个文件，搜索并替换，把 .\ 替换成 (空格)，TexLive里的latex有点傲娇，不认识 .\ 。
 
-5、然后就可以啦~
+5 、然后就可以啦~
 ========================================================================
 
 
