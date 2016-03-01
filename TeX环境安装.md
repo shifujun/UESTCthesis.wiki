@@ -5,7 +5,7 @@
 - [Mac平台](https://github.com/shifujun/UESTCthesis/wiki/TeX环境安装#mac平台)
 
 # Windows平台
-如果您的电脑上装有CTeX套装，请先卸载它。因为它很久不更新了，会造成很多奇怪的问题。
+**如果您的电脑上装有CTeX套装，请先卸载它。因为它很久不更新了，会造成很多奇怪的问题。**
 
 Windows平台上一般使用MiKTeX套装，它集成了TeX的各种编译器、辅助工具还能管理LaTeX宏包，并在缺失宏包时自动联网下载、安装。同时它还自带了名为TexWorks的TeX编辑器。
 
@@ -45,6 +45,10 @@ MiKTeX的官方网站是：[http://miktex.org/](http://miktex.org/)，但是其�
 编译完成后检查*工作目录*中新生成的thesis.pdf文件。
 
 至此，你的MiKTeX已经可以离线正常编译UESTCthesis模板了。
+
+当然了，或许你已留意到，MikTeX自带的Texworks编辑器很简陋，约等于记事本加上几个编译按钮。
+因此你可以另行安装一个适用于LaTeX的文本编辑器，例如TexMaker。
+
 # Linux平台
 Linux的许多发行版如Ubuntu、ArchLinux等具有自己的软件管理器，一般都会将TeXLive管理在内。可直接用管理器安装TeXLive2014版。
 
