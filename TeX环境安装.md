@@ -34,7 +34,10 @@ MiKTeX的官方网站是：[http://miktex.org/](http://miktex.org/)，但是其�
 ![更改默认源步骤1](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX09.jpg)  
 ![更改默认源步骤2](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX10.jpg)  
 _此处，新版本的Miktex在Install from Internet下还会有一个复选框，叫做Install pre-release package (experimental)，请勿勾选此复选框。_
+
 ![更改默认源步骤3](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX11.jpg)  
+_有些同学问找不到图中的stuhome.net怎么办，其实没关系的，这里选择任何一个CHINA的更新服务器都可以有较好的下载速度。通常我们建议使用北京交大(BJTU)、中国科大(USTC)、华中科大(HUST)的更新服务器。_
+
 ![更改默认源步骤4](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX12.jpg)  
 等待最后这个Synchronize对话框自动关闭后关闭Package Manager (Admin)即可。
 
