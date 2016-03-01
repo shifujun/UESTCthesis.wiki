@@ -33,6 +33,7 @@ MiKTeX的官方网站是：[http://miktex.org/](http://miktex.org/)，但是其�
 打开**开始菜单\MiKTeX 2.9\Maintenance (Admin)\Package Manager (Admin)**，选择菜单栏上的Repository->Change Package Repository..  
 ![更改默认源步骤1](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX09.jpg)  
 ![更改默认源步骤2](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX10.jpg)  
+_此处，新版本的Miktex在Install from Internet下还会有一个复选框，叫做Install pre-release package (experimental)，请勿勾选此复选框。_
 ![更改默认源步骤3](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX11.jpg)  
 ![更改默认源步骤4](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX12.jpg)  
 等待最后这个Synchronize对话框自动关闭后关闭Package Manager (Admin)即可。
