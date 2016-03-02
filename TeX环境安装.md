@@ -56,13 +56,13 @@ _有些同学问找不到图中的stuhome.net怎么办，其实没关系的，�
 因此你可以另行安装一个适用于LaTeX的文本编辑器，例如TexMaker。
 
 # Linux平台
-Linux的许多发行版如Ubuntu、ArchLinux等具有自己的软件管理器，一般都会将TeXLive管理在内。可直接用管理器安装TeXLive2014版。
+Linux的许多发行版如Ubuntu、ArchLinux等具有自己的软件管理器，一般都会将TeXLive管理在内。可直接用管理器安装TeXLive2015版。
 
 安装后的操作和Mac平台完全一致。即从Windows复制两字体，解压编译脚本，运行。详见Mac安装部分。作者近日没时间安装Linux进行截图，但可以保证之前确实在Linux上测试过，UESTCthesis可在Linux中使用。
 
 如果你的发行版中没有TeXLive，则需要下载TeXLive的ISO安装镜像进行安装。
 ## 下载镜像
-推荐我校镜像站：[下载镜像](http://mirrors.stuhome.net/CTAN/systems/texlive/Images/texlive2014.iso)。
+推荐我校镜像站：[下载镜像](http://mirrors.stuhome.net/CTAN/systems/texlive/Images/texlive2015.iso)。
 
 ## 安装
 
