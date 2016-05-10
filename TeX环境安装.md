@@ -43,7 +43,7 @@ _有些同学问找不到图中的stuhome.net怎么办，其实没关系的，�
 
 设置好更新服务器后，接下来需要更新MikTeX。打开 **开始菜单\MiKTeX 2.9\Maintenance (Admin)\Update (Admin)**，按默认选项点下一步即可，在选择更新的Package界面，保持其默认选择要更新的Package，点击下一步，然后等待更新完毕。更新完毕后请重复此步骤，更新第二次(因为一些新的Package会依赖另一些新的基础Package，所以是分了两次更新的)。第二次更新完毕后，MikTeX已处于可用状态。
 
-将模板下载到本地后（下载地址：[https://github.com/shifujun/UESTCthesis/archive/master.zip](https://github.com/shifujun/UESTCthesis/archive/master.zip "https://github.com/shifujun/UESTCthesis/archive/master.zip")），先解压，然后进入example*工作目录*。再从**windows下编译脚本.zip**中解压出两个bat文件放在工作目录中。如下图：  
+将模板下载到本地后（下载地址：[https://github.com/shifujun/UESTCthesis/archive/master.zip](https://github.com/shifujun/UESTCthesis/archive/master.zip "https://github.com/shifujun/UESTCthesis/archive/master.zip")），先解压，然后进入template*工作目录*。再从**windows下编译脚本.zip**中解压出两个bat文件放在工作目录中。如下图：  
 ![解压编译脚本](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/Compile01.jpg)  
 然后双击compile.bat即开始编译，如下图：  
 ![开始编译](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/Compile02.jpg)  
