@@ -56,9 +56,10 @@ _有些同学问找不到图中的stuhome.net怎么办，其实没关系的，�
 因此你可以另行安装一个适用于LaTeX的文本编辑器，例如TexMaker。
 
 # Linux平台
-Linux的许多发行版如Ubuntu、ArchLinux等具有自己的软件管理器，一般都会将TeXLive管理在内。可直接用管理器安装TeXLive2015版。
-
-安装后的操作和Mac平台完全一致。即从Windows复制两字体，解压编译脚本，运行。详见Mac安装部分。作者近日没时间安装Linux进行截图，但可以保证之前确实在Linux上测试过，UESTCthesis可在Linux中使用。
+Linux的许多发行版如Ubuntu、ArchLinux等具有自己的软件管理器，一般都会将TeXLive管理在内。可直接用管理器安装TeXLive。
+例如Ubuntu平台：
+`$ sudo apt-get install texlive-full`
+注意，不要只安装texlive，即`$ sudo apt-get install texlive`，否则会导致编译时找不到文件。
 
 如果你的发行版中没有TeXLive，则需要下载TeXLive的ISO安装镜像进行安装。
 ## 下载镜像
@@ -82,33 +83,14 @@ Linux的许多发行版如Ubuntu、ArchLinux等具有自己的软件管理器，
 将create symlinks in system directories后面的选项设置为Yes，如下图所示，点击顺序：青－》红－》蓝－》黄。等待安装结束即可。
 ![安装示意](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/texlive-install.png)
 
-## XeCJK字体
+## 处理字体问题
+以Windows 10 为例：
 
-以添加Windows系统字体为例，先准备好需要安装的字体。
+执行以下操作前请确认您已拥有Windows 10的使用权，仅仅是因为不方便从本机复制！
+从其他Windows平台的电脑复制Windows系统目录中`Fonts`目录下的`simhei.ttf`及`simsun.ttc`(在资源管理器右上角的搜索框中搜索`宋体`，`黑体`，虽然文件名显示是中文，但是复制后会显示原名），在Linux的`/usr/share/fonts`目录下新建一个文件夹，如`winfonts`，把复制的字体放到这里。
+然后执行：
 
-创建文件夹在用户目录下，方便管理：
-
-`mkdir ~/.fonts/winfonts`
-
-拷贝字体到创建的文件夹：
-
-`cp *.tt? ~/.fonts/winfonts`
-
-获取字体权限(可选)：
-
-`sudo chmod a+x ~/.fonts/winfonts`
-
-创建索引数据：
-
-`cd ~/.fonts/winfonts`
-
-`mkfontscale`
-
-`mkfontdir`
-
-更新字体库：
-
-`fc-cache -vf`
+`$ sudo fc-cache -fv`
 
 # Mac平台
 ## 下载并安装MacTeX
