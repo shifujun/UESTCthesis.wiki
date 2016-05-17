@@ -1,4 +1,4 @@
-模板的Wiki已基本完成。通常使用LaTeX编写论文不可能拿来就立即使用。模板的Wiki内容并不是非常多，强烈建议用户至少读完全部的必读内容再使用模板。如果有哪些内容是看不懂的，可以新建issue说明。** 建议下载下面参考书备用 [lshort-zh-cn.pdf](http://pan.baidu.com/s/1o8rgnKA)，新手如想较为系统的入门，还可参考如下网址[新手请先读我](http://bbs.ctex.org/forum.php?mod=viewthread&tid=48244&page=1#pid337079)**
+模板的Wiki已基本完成。通常使用LaTeX编写论文不可能拿来就立即使用。模板的Wiki内容并不是非常多，强烈建议用户至少读完全部的必读内容再使用模板。如果有哪些内容是看不懂的，可以新建issue说明。** 建议下载下面参考书备用 [lshort-zh-cn.pdf](http://pan.baidu.com/s/1o8rgnKA)，新手如想较为系统的入门，还可参考如下网址 [新手请先读我](http://bbs.ctex.org/forum.php?mod=viewthread&tid=48244&page=1#pid337079) **
 
 Wiki的编辑权限已开放。我非常欢迎大家帮我编辑Wiki，包括改动我写的Wiki，帮我修改一些描述不清或者啰嗦的地方。如果我将您的编辑改动回来了，也希望您能谅解，我一定是想强调什么内容才会这样做的。
 
