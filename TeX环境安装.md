@@ -36,17 +36,17 @@ Windows平台上一般有3个选择：
 ![安装MiKTeX步骤截图8](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX08.jpg)  
 
     前面安装的MiKTeX是Basic版的，其包含的宏包较为基础，缺少部分UESTCthesis模板所需的宏包。缺少的宏包在第一次编译模板时会自动联网下载安装。
-
+    
     编译前，我们首先设置一下MiKTeX的镜像源，以便加快下载宏包的速度。  
 打开**开始菜单\MiKTeX 2.9\Maintenance (Admin)\Package Manager (Admin)**，选择菜单栏上的Repository->Change Package Repository..  
 ![更改默认源步骤1](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX09.jpg)  
 ![更改默认源步骤2](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX10.jpg)  
 _此处，新版本的Miktex在Install from Internet下还会有一个复选框，叫做Install pre-release package (experimental)，请勿勾选此复选框。_
 
-![更改默认源步骤3](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX11.jpg)  
+    ![更改默认源步骤3](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX11.jpg)  
 _有些同学问找不到图中的stuhome.net怎么办，其实没关系的，这里选择任何一个CHINA的更新服务器都可以有较好的下载速度。通常我们建议使用北京交大(BJTU)、中国科大(USTC)、华中科大(HUST)的更新服务器。_
 
-![更改默认源步骤4](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX12.jpg)  
+    ![更改默认源步骤4](https://github.com/shifujun/UESTCthesis/wiki/images/TeX环境安装/InstallMiKTeX12.jpg)  
 等待最后这个Synchronize对话框自动关闭后关闭Package Manager (Admin)即可。
 
     设置好更新服务器后，接下来需要更新MikTeX。打开 **开始菜单\MiKTeX 2.9\Maintenance (Admin)\Update (Admin)**，按默认选项点下一步即可，在选择更新的Package界面，保持其默认选择要更新的Package，点击下一步，然后等待更新完毕。更新完毕后请重复此步骤，更新第二次(因为一些新的Package会依赖另一些新的基础Package，所以是分了两次更新的)。第二次更新完毕后，MikTeX已处于可用状态。
