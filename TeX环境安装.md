@@ -7,7 +7,13 @@
 # Windows平台
 **如果您的电脑上装有CTeX套装，请先卸载它。因为它很久不更新了，会造成很多奇怪的问题。**
 
-Windows平台上一般使用MiKTeX套装，它集成了TeX的各种编译器、辅助工具还能管理LaTeX宏包，并在缺失宏包时自动联网下载、安装。同时它还自带了名为TexWorks的TeX编辑器。
+Windows平台上一般有3个选择：
+
+1. TeXLive套装（推荐）
+    TeXLive套装是跨平台的，好处是默认安装了所有宏包，所以不会出现某个宏包缺失的麻烦（下载可参考下面Linux系统部分介绍）。其前端是自带的TeXworks，虽简洁，但也略显简陋。推荐再额外安装TeXstudio([http://texstudio.sourceforge.net/](http://texstudio.sourceforge.net/))作为前端编辑器（所以可以在安装TeXLive时选择不安装TeXworks）。TeXLive完整镜像为近3GB大小的.iso镜像，Win7可解压后安装或者通过使用 UltraISO软碟通将其加载到驱动器安装；Win8及Win10可直接安装。具体安装步骤可直接参考下面Linux系统下的安装方式（以下网址也可参考[https://zhuanlan.zhihu.com/p/19779481](https://zhuanlan.zhihu.com/p/19779481)）
+
+2. MiKTeX套装
+    它集成了TeX的各种编译器、辅助工具还能管理LaTeX宏包，并在缺失宏包时自动联网下载、安装(如果没连外网可能遇到缺少宏包问题)。同时它还自带了名为TexWorks的TeX编辑器（功能虽友好但稍显简陋）。
 
 MiKTeX具有32位和64位两种安装包。据经验其32位版本在64位的Windows上编译速度明显变慢。因而安装前确认Windows是32位还是64位的版本十分重要。  
 确认方法：  
@@ -53,7 +59,10 @@ _有些同学问找不到图中的stuhome.net怎么办，其实没关系的，�
 至此，你的MiKTeX已经可以离线正常编译UESTCthesis模板了。
 
 当然了，或许你已留意到，MikTeX自带的Texworks编辑器很简陋，约等于记事本加上几个编译按钮。
-因此你可以另行安装一个适用于LaTeX的文本编辑器，例如TexMaker。
+因此你可以另行安装一个适用于LaTeX的文本编辑器，例如TeXstudio、TexMaker等。
+
+3. CTeX套装
+最新的模板已经不关心TeX发行版带什么宏包了，所以装CTeX套装也没问题。安装方式比较简单。（现在一般安装此套装的必要性不大）
 
 # Linux平台
 Linux的许多发行版如Ubuntu、ArchLinux等具有自己的软件管理器，一般都会将TeXLive管理在内。可直接用管理器安装TeXLive。
