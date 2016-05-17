@@ -5,11 +5,11 @@
 - [Mac平台](https://github.com/shifujun/UESTCthesis/wiki/TeX环境安装#mac平台)
 
 # Windows平台
-**如果您的电脑上装有CTeX套装，请先卸载它。因为它很久不更新了，会造成很多奇怪的问题。**
+**如果您的电脑上装有旧版CTeX套装，请先卸载它。因为它很久不更新了，会造成很多奇怪的问题。**
 
 Windows平台上一般有3个选择：
 
-1. TeXLive套装（推荐）
+1. TeXLive套装（最推荐）
 
     TeXLive套装是跨平台的，好处是默认安装了所有宏包，所以不会出现某个宏包缺失的麻烦（下载可参考下面Linux系统部分介绍）。其前端是自带的TeXworks，虽简洁，但也略显简陋。推荐再额外安装TeXstudio([http://texstudio.sourceforge.net/](http://texstudio.sourceforge.net/))作为前端编辑器（所以可以在安装TeXLive时选择不安装TeXworks）。TeXLive完整镜像为近3GB大小的.iso镜像，Win7可解压后安装或者通过使用 UltraISO软碟通将其加载到驱动器安装；Win8及Win10可直接安装。具体安装步骤可直接参考下面Linux系统下的安装方式（以下网址也可参考[https://zhuanlan.zhihu.com/p/19779481](https://zhuanlan.zhihu.com/p/19779481)）
 
