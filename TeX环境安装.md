@@ -80,7 +80,7 @@ Linux的许多发行版如Ubuntu、ArchLinux等具有自己的软件管理器，
 
 如果你的发行版中没有TeXLive，则需要下载TeXLive的ISO安装镜像进行安装。
 ## 下载镜像
-推荐我校镜像站：[下载镜像](http://mirrors.stuhome.net/CTAN/systems/texlive/Images/texlive2015.iso)。
+推荐我校镜像站：[下载镜像](http://mirrors.stuhome.net/CTAN/systems/texlive/Images/texlive2016.iso)。
 
 ## 安装
 
