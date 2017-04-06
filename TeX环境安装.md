@@ -18,8 +18,8 @@ Windows平台上一般有3个选择：
            或者[备用下载镜像](http://mirror.hust.edu.cn/CTAN/systems/texlive/Images/texlive2016.iso)
 
 ## 安装
-    可参考[https://zhuanlan.zhihu.com/p/19779481](https://zhuanlan.zhihu.com/p/19779481)（也可参考下面Linux系统下的安装方式）
-    （另：TeXLive完整镜像为近3GB大小的.iso镜像，Win7可解压后安装或者通过使用 UltraISO软碟通将其加载到驱动器安装；Win8及Win10可直接安装。）
+可参考[https://zhuanlan.zhihu.com/p/19779481](https://zhuanlan.zhihu.com/p/19779481)（也可参考下面Linux系统下的安装方式）
+（另：TeXLive完整镜像为近3GB大小的.iso镜像，Win7可解压后安装或者通过使用 UltraISO软碟通将其加载到驱动器安装；Win8及Win10可直接安装。）
 
 2. MiKTeX套装
 
