@@ -28,8 +28,8 @@ TeXLive套装是跨平台的，好处是默认安装了所有宏包，所以不�
 自带TeXworks，若使用TeXstudio，则可以在安装TeXLive时选择不安装TeXworks。
 
 ### 下载镜像
-[清华镜像站](https://mirrors.tuna.tsinghua.edu.cn/CTAN/systems/texlive/Images/texlive2016.iso)，
-[华中科大镜像站](http://mirror.hust.edu.cn/CTAN/systems/texlive/Images/texlive2016.iso)。
+[清华镜像站](https://mirrors.tuna.tsinghua.edu.cn/CTAN/systems/texlive/Images/texlive2020.iso)，
+[华中科大镜像站](http://mirror.hust.edu.cn/CTAN/systems/texlive/Images/texlive2020.iso)。
 
 ### 安装
 可参考[知乎专栏](https://zhuanlan.zhihu.com/p/19779481)，
